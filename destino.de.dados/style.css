@@ -1,0 +1,148 @@
+body{
+    background-color: lightpink;
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: hotpink;
+    height: 100px;
+}
+.rainbowdash{
+    background-color: hotpink;
+    width: 570px;
+    height: 730px;
+    position: relative;
+    left: 600px;
+    bottom: 670px;
+    border-style: groove;
+    box-shadow: 12px 12px 30px black;
+}
+.logo{
+    max-width: 300px;
+    left: 30px;
+    top: 15px;
+}
+.celestia{
+    max-width: 450px;
+    position: absolute;
+    bottom: 3px;
+    left: 300px;
+    z-index: 2;
+}
+.inteligente{
+    max-width: 150px;
+    bottom: 810px;
+    position: absolute;
+    left: 1320px;
+}
+.azul{
+    max-width: 97px;
+     bottom: 810px;
+    position: absolute;
+    left: 1450px;
+    z-index: 3;
+}
+.fluttershy{
+    max-width: 100px;
+     bottom: 800px;
+    position: absolute;
+    left: 1550px;
+}
+.applejack{
+    max-width: 100px;
+     bottom: 805px;
+    position: absolute;
+    left: 1645px;
+}
+.pinkiepie{
+    max-width: 105px;
+     bottom: 810px;
+    position: absolute;
+    left: 1750px;
+}
+.link-wiki{
+    position: absolute;
+    left: 330px;
+    bottom: 810px;
+    color: aliceblue;
+    font-size: 20px;
+}
+.link-quiz{
+    position: absolute;
+    left: 550px;
+    bottom: 810px;
+    color: aliceblue;
+    font-size: 20px;
+}
+.pensando{
+    position: relative;
+    left: 1400px;
+    bottom: 250px;
+    max-width: 515px;
+}
+.nat{
+    bottom: 500px;
+    position: relative;
+    top: 100px;
+    left: 1490px;
+    z-index: 3;
+}
+.yelena{
+    top: 79px;
+    position: relative;
+    left: 1503px;
+}
+.belova{
+    top: 57px;
+    position: relative;
+    left: 1490px;
+}
+.viuvanegra{
+    top: 37px;
+    position: relative;
+    left: 1478px;
+}
+.redroom{
+    top: 20px;
+    position: relative;
+    left: 1503px;
+    z-index: 4;
+}
+footer{
+    background-color: hotpink;
+    height: 100px;
+    position: relative;
+}
+.spike{
+    position: relative;
+    left: 1167px;
+    max-width: 260px;
+    top: 86px;
+}
+.inscrever{
+    position: relative;
+    left: 147px;
+    top: 10px;
+    color: aliceblue;
+}
+.cat{
+    position: relative;
+    left: 70px;
+    top: 115px;
+    color: aliceblue;
+    font-size: 30px;
+}
+.dog{
+    color: floralwhite;
+    position: relative;
+    left: 140px;
+    top: 120px;
+    font-size: 30px;
+}
+.ponys{
+    max-width: 450px;
+    position: relative;
+    left: 230px;
+    top: 180px;
+}
